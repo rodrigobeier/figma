@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pagamento — Sound creep</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <h1 class="logo">Sound creep®</h1>
+  </header>
+
+  <main>
+
+    <section aria-label="Resumo do pedido">
+      <table>
+        <thead>
+          <tr><th>Produto</th><th>Qtd.</th><th>Preço</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <img src="img/guitarra1.jpg" alt="" width="40" height="40">
+              Guitarra Tagima T550 Telecaster Candy Apple
+            </td>
+            <td>1</td>
+            <td>R$ 1.890,00</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>Subtotal: R$ 1.890,00 · Frete: (definido pelo CEP)</p>
+    </section>
+
+    <form id="formPay" action="agradecimento.html" method="get">
+      <!-- CADASTRO -->
+      <fieldset>
+        <legend>Cadastro</legend>
+        <label>Nome Completo * <input name="nome" required></label>
+        <label>CPF * <input name="cpf" required></label>
+        <label>Data de Nascimento * <input name="nasc" type="date" required></label>
+        <label>Número de Telefone * <input name="cel" required></label>
+        <label>Telefone Fixo (opcional) <input name="fixo"></label>
+        <label>Mensagem (opcional) <textarea name="msg"></textarea></label>
+      </fieldset>
+
+      <!-- ENTREGA -->
+      <fieldset>
+        <legend>Entrega</legend>
+        <label>CEP * <input name="cep" required></label>
+        <label>País * <input name="pais" required></label>
+        <label>Estado * <input name="estado" required></label>
+        <label>Cidade * <input name="cidade" required></label>
+        <label>Bairro * <input name="bairro" required></label>
+        <label>Endereço * <input name="endereco" required></label>
+        <label>Número * <input name="numero" required></label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Pagamento</legend>
+        <label>Número do Cartão * <input name="cartao" required></label>
+        <label>Nome impresso * <input name="nomecartao" required></label>
+        <label>Validade * <input name="validade" placeholder="MM/AA" required></label>
+        <label>CVV * <input name="cvv" required></label>
+      </fieldset>
+
+      <div class="pay-actions">
+  <a href="carrinho.html" class="btn-back">← Voltar ao carrinho</a>
+  <button type="submit">Finalizar Compra</button>
+</div>
+    </form>
+  </main>
+
+</body>
+</html>

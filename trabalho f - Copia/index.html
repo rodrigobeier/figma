@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-br"> 
+<head>
+  <meta charset="utf-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- responsivo no celular -->
+  <title>Sound Creep — Loja</title>
+
+  <link rel="stylesheet" href="style.css"> <!-- seu CSS principal -->
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- HEADER (topo do site) -->
+  <header class="header">
+    <!-- barra de cima: logo | busca | ações -->
+    <div class="topbar">
+      <a href="index.html" class="logo">Sound creep®</a>
+
+      <!-- formulário de busca (com acessibilidade) -->
+      <form id="formBusca" role="search" aria-label="Buscar produtos" class="busca">
+        <label for="q" class="sr-only">Buscar</label> <!-- texto só pra leitores de tela -->
+        <input id="q" name="q" type="search" placeholder="Buscar">
+        <button type="submit" title="Buscar"></button>
+      </form>
+
+      <!-- links rápidos (carrinho e login) -->
+      <div class="acoes">
+        <a href="carrinho.html" title="Carrinho">Carrinho</a>
+        <a href="login.html" title="Login">Perfil</a>
+      </div>
+    </div>
+
+    <!-- menu de categorias (atalhos que descem pra seção da página) -->
+    <nav class="subnav" aria-label="categorias">
+      <a href="#guitarras" class="ativo">Guitarras</a> <!-- âncora pra seção #guitarras -->
+      <a href="#capas">Capas</a>
+      <a href="#cordas">Cordas</a>
+      <a href="#amplificadores">Amplificadores</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO (banner grandão com imagem + título) -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-img">
+        <img src="img/guitarra.jpg" alt="Guitarrista no estúdio"> <!-- imagem do banner -->
+      </div>
+      <div class="hero-texto">
+        <h1 id="hero-title">Encontre a <br>guitarra que<br>é a sua cara</h1>
+        <!-- o id do h1 é referenciado no aria-labelledby ali em cima -->
+      </div>
+    </section>
+
+    <!-- ================== LISTAS DE PRODUTOS ================== -->
+    <!-- cada bloco abaixo é uma categoria com 4 cards -->
+
+    <!-- GUITARRAS -->
+    <section id="guitarras" class="lista-wrapper" aria-labelledby="ttl-guitarras">
+      <h2 id="ttl-guitarras">Guitarras</h2>
+
+      <!-- grid de produtos (o CSS usa display:grid aqui) -->
+      <div class="grid-produtos">
+        <!-- cada <article> é um card de produto clicável -->
+        <article class="produto">
+          <a href="produto1.html"> <!-- guitarras levam pro produto1.html -->
+            <div class="thumb">
+              <img src="img/guitarra1.jpg" alt="Guitarra Tagima T550 Telecaster Candy Apple">
+            </div>
+            <h3>Guitarra Tagima T550 Telecaster Candy Apple</h3>
+            <p class="preco">R$ 1.890,00</p>
+            <p class="parcela">10x de R$ 189,00 sem juros</p>
+          </a>
+        </article>
+
+        <article class="produto">
+          <a href="produto1.html">
+            <div class="thumb">
+              <img src="img/guitarra2.jpg" alt="Guitarra Cort G250SE 6 Series HSS">
+            </div>
+            <h3>Guitarra Cort G250SE 6 Series HSS</h3>
+            <p class="preco">R$ 3.379,00</p>
+            <p class="parcela">10x de R$ 337,90 sem juros</p>
+          </a>
+        </article>
+
+        <article class="produto">
+          <a href="produto1.html">
+            <div class="thumb">
+              <img src="img/guitarra3.jpg" alt="Guitarra Ibanez Jem 7VP Steve Vai">
+            </div>
+            <h3>Guitarra Ibanez Jem 7VP Steve Vai</h3>
+            <p class="preco">R$ 21.911,12</p>
+            <p class="parcela">10x de R$ 2.191,12 sem juros</p>
+          </a>
+        </article>
+
+        <article class="produto">
+          <a href="produto1.html">
+            <div class="thumb">
+              <img src="img/guitarra4.jpg" alt="Guitarra Tagima Stella NTN Mahogany">
+            </div>
+            <h3>Guitarra Tagima Stella NTN Mahogany</h3>
+            <p class="preco">R$ 2.639,12</p>
+            <p class="parcela">10x de R$ 263,91 sem juros</p>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- CAPAS -->
+    <section id="capas" class="lista-wrapper" aria-labelledby="ttl-capas">
+      <h2 id="ttl-capas">Capas</h2>
+
+      <div class="grid-produtos">
+        <article class="produto">
+          <a href="produto2.html"> <!-- capas levam pro produto2.html -->
+            <div class="thumb">
+              <img src="img/capa1.jpg" alt="Capa Tagima Luxo – Strat/Tele">
+            </div>
+            <h3>Capa Tagima Luxo – Strat/Tele</h3>
+            <p class="preco">R$ 199,90</p>
+            <p class="parcela">10x de R$ 19,99 sem juros</p>
+          </a>
+        </article>
+
+        <article class="produto">
+          <a href="produto2.html">
+            <div class="thumb">
+              <img src="img/capa2.jpg" alt="Capa Fender Urban">
+            </div>
+            <h3>Capa Fender Urban</h3>
+            <p class="preco">R$ 349,90</p>
+            <p class="parcela">10x de R$ 34,99 sem juros</p>
+          </a>
+        </article>
+
+        <article class="produto">
+          <a href="produto2.html">
+            <div class="thumb">
+              <img src="img/capa3.jpg" alt="Capa Gator Transit">
+            </div>
+            <h3>Capa Gator Transit</h3>
+            <p class="preco">R$ 589,00</p>
+            <p class="parcela">10x de R$ 58,90 sem juros</p>
+          </a>
+        </article>
+
+        <article class="produto">
+          <a href="produto2.html">
+            <div class="thumb">
+              <img src="img/capa4.jpg" alt="Capa RockBag Deluxe">
+            </div>
+            <h3>Capa RockBag Deluxe</h3>
+            <p class="preco">R$ 279,00</p>
+            <p class="parcela">10x de R$ 27,90 sem juros</p>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- CORDAS -->
+    <section id="cordas" class="lista-wrapper" aria-labelledby="ttl-cordas">
+      <h2 id="ttl-cordas">Cordas</h2>
+
+      <div class="grid-produtos">
+        <article class="produto">
+          <a href="produto3.html"> <!-- cordas levam pro produto3.html -->
+            <div class="thumb">
+              <img src="img/corda1.jpg" alt="Cordas Ernie Ball Regular Slinky 010–046">
+            </div>
+            <h3>Ernie Ball Regular Slinky 010–046</h3>
+            <p class="preco">R$ 59,90</p>
+            <p class="parcela">6x de R$ 9,98 sem juros</p>
+          </a>
+        </article>
+
+        <article class="produto">
+          <a href="produto3.html">
+            <div class="thumb">
+              <img src="img/corda2.jpg" alt="Cordas Elixir Nanoweb 010–046">
+            </div>
+            <h3>Elixir Nanoweb 010–046</h3>
+            <p class="preco">R$ 129,90</p>
+            <p class="parcela">6x de R$ 21,65 sem juros</p>
+          </a>
+        </article>
+
+        <article class="produto">
+          <a href="produto3.html">
+            <div class="thumb">
+              <img src="img/corda3.jpg" alt="Cordas D'Addario EXL110 010–046">
+            </div>
+            <h3>D'Addario EXL110 010–046</h3>
+            <p class="preco">R$ 62,90</p>
+            <p class="parcela">6x de R$ 10,48 sem juros</p>
+          </a>
+        </article>
+
+        <article class="produto">
+          <a href="produto3.html">
+            <div class="thumb">
+              <img src="img/corda4.jpeg" alt="Cordas SG 010">
+            </div>
+            <h3>SG 010</h3>
+            <p class="preco">R$ 39,90</p>
+            <p class="parcela">4x de R$ 9,98 sem juros</p>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- AMPLIFICADORES -->
+    <section id="amplificadores" class="lista-wrapper" aria-labelledby="ttl-amps">
+      <h2 id="ttl-amps">Amplificadores</h2>
+
+      <div class="grid-produtos">
+        <article class="produto">
+          <a href="produto4.html"> <!-- amps levam pro produto4.html -->
+            <div class="thumb">
+              <img src="img/amplificador1.jpg" alt="Amplificador Fender Mustang LT25">
+            </div>
+            <h3>Fender Mustang LT25</h3>
+            <p class="preco">R$ 1.399,00</p>
+            <p class="parcela">10x de R$ 139,90 sem juros</p>
+          </a>
+        </article>
+
+        <article class="produto">
+          <a href="produto4.html">
+            <div class="thumb">
+              <img src="img/amplificador2.jpg" alt="Amplificador Boss Katana 50 MkII">
+            </div>
+            <h3>Boss Katana 50 MkII</h3>
+            <p class="preco">R$ 2.599,00</p>
+            <p class="parcela">10x de R$ 259,90 sem juros</p>
+          </a>
+        </article>
+
+        <article class="produto">
+          <a href="produto4.html">
+            <div class="thumb">
+              <img src="img/amplificador3.jpg" alt="Amplificador Marshall MG30GFX">
+            </div>
+            <h3>Marshall MG30GFX</h3>
+            <p class="preco">R$ 2.199,00</p>
+            <p class="parcela">10x de R$ 219,90 sem juros</p>
+          </a>
+        </article>
+
+        <article class="produto">
+          <a href="produto4.html">
+            <div class="thumb">
+              <img src="img/amplificador4.jpg" alt="Amplificador Orange Crush 20">
+            </div>
+            <h3>Orange Crush 20</h3>
+            <p class="preco">R$ 1.199,00</p>
+            <p class="parcela">10x de R$ 119,90 sem juros</p>
+          </a>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="footer">
+    <p>© 2025 Sound creep</p>
+    <div class="redes-sociais">
+      <!-- links externos abrem em nova aba; rel evita problemas de segurança -->
+      <a href="https://x.com/Lucas_Beier_?t=jDZAVQoywyVj38-sFWfb5w&s=09" target="_blank" rel="noopener noreferrer">Twitter</a> |
+      <a href="https://www.instagram.com/luh_.rbeier?igsh=MXNucDBtNGt1M2EydQ==" target="_blank" rel="noopener noreferrer">Instagram</a> |
+      <a href="https://github.com/rodrigobeier/figma" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+  </footer>
+
+</body>
+</html>
